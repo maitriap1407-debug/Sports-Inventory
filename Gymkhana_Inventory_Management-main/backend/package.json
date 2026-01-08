@@ -1,0 +1,39 @@
+{
+  "name": "sports-inventory-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Sports Inventory Management System",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "start:cluster": "node cluster.js",
+    "dev": "node --watch server.js",
+    "migrate:used-equipment": "node scripts/migrateUsedEquipment.js",
+    "fix:inventory-issues": "node scripts/fixInventoryIssues.js",
+    "check:users": "node scripts/checkUsers.js",
+    "cleanup:zero-quantity": "node scripts/cleanupZeroQuantity.js",
+    "test:db-connection": "node scripts/testDatabaseConnection.js",
+    "test:overdue": "node scripts/testOverdueCalculation.js",
+    "test:data-consistency": "node scripts/testDataConsistency.js",
+    "test:field-validation": "node scripts/testFieldValidation.js",
+    "test:all": "node scripts/runAllTests.js",
+    "test": "npm run test:all"
+  },
+  "keywords": [
+    "sports",
+    "inventory",
+    "management"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongodb": "^6.3.0",
+    "multer": "^2.0.2",
+    "xlsx": "^0.18.5"
+  }
+}
